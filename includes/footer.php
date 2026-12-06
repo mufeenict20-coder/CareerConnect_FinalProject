@@ -5,7 +5,7 @@
     <div class="row align-items-center">
       <div class="col-md-12 text-center">
         <span class="fw-bold text-white me-2"><i class="bi bi-briefcase-fill text-sapphire"></i> CareerConnect</span>
-        <small>&copy; <?= date('Y') ?> BSc (Hons) in IT Final Year Project | Completed by: MUFEEN | THASLEEM | JEMSITH HASSAN</small>
+        <small>&copy; <?= date('Y') ?> BSc (Hons) in IT Final Year Project | Completed by: MUFEEN | THASLEEM | JAMZITH HASAN </small>
       </div>
     </div>
   </div>
